@@ -1,0 +1,167 @@
+
+/* ================================
+   DEVSPACE - GLOBAL STYLES
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #20243a;
+  background: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary-color: #635bdb;
+  --primary-dark: #5047c5;
+  --heading-color: #20243a;
+  --text-color: #667085;
+  --light-bg: #f7f8fc;
+  --border-color: #eaecf0;
+  --white: #ffffff;
+
+  --font-heading: 'DM Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --container-width: 1350px;
+  --section-spacing: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--heading-color);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: var(--container-width);
+}
+
+/* Common section styles */
+
+.section-padding {
+  padding-top: var(--section-spacing);
+  padding-bottom: var(--section-spacing);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  color: var(--heading-color);
+}
+
+.section-description {
+  color: var(--text-color);
+  font-size: 16px;
+}
+
+/* Buttons */
+
+.btn-primary-custom {
+  background: var(--primary-color);
+  color: var(--white);
+  border: 1px solid var(--primary-color);
+  border-radius: 8px;
+  padding: 11px 22px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: var(--white);
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 55px;
+  }
+}
+
+
+/* =================================
+   HOMEPAGE RESPONSIVE POLISH
+================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 55px;
+  }
+
+  .section-padding {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .section-description {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  :root {
+    --section-spacing: 45px;
+  }
+
+  .section-padding {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+}
