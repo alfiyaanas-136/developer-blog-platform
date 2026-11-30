@@ -4,7 +4,7 @@ A modern developer blogging platform built with React, JavaScript, React Router,
 
 ## 🌐 Live Demo
 
-**Live Website:** https://developer-blog-platform-ghqq4tjsi-alfiyaanas-136.vercel.app/
+**Live Website:** https://developer-blog-platform-xi.vercel.app/
 
 **Backend API:** https://developer-blog-api.onrender.com/articles
 
@@ -23,6 +23,20 @@ A modern developer blogging platform built with React, JavaScript, React Router,
 - **Responsive UI:** Designed for desktop, tablet, and mobile devices.
 - **REST API Integration:** Retrieve article data from a deployed JSON Server backend.
 - **Reusable Components:** Organized component architecture and centralized bookmark state management.
+
+## 📸 Project Screenshots
+
+### Home Page
+![DevSpace Home Page](screenshots/homepage.png)
+
+### Articles Page
+![DevSpace Articles Page](screenshots/articles.png)
+
+### Article Details
+![DevSpace Article Details](screenshots/article-details.png)
+
+### Bookmarks Page
+![DevSpace Bookmarks](screenshots/bookmarks.png)
 
 ## 🛠️ Technologies Used
 
@@ -55,6 +69,11 @@ A modern developer blogging platform built with React, JavaScript, React Router,
 ```text
 developer-blog-platform/
 ├── public/
+├── screenshots/
+│   ├── homepage.png
+│   ├── articles.png
+│   ├── article-details.png
+│   └── bookmarks.png
 ├── src/
 │   ├── assets/
 │   ├── components/
