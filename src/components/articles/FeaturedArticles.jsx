@@ -60,7 +60,7 @@ function FeaturedArticles() {
               const bookmarked = isBookmarked(article.slug);
 
               return (
-                <Col key={article.id} lg={4} md={6}>
+                <Col key={article.id} lg={3} md={6} sm={6}>
                   <article className="featured-article-card">
                     <div className="featured-article-image-wrapper">
                       <Link to={`/articles/${article.slug}`}>

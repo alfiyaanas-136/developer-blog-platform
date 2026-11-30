@@ -1,7 +1,8 @@
 
 .featured-articles-section {
-  padding: 85px 0;
+  padding: 55px 0;
   background: #ffffff;
+  min-height: 0;
 }
 
 .featured-section-header {
@@ -72,7 +73,7 @@
 
 .featured-article-image-wrapper {
   position: relative;
-  height: 215px;
+  height: 155px;
   overflow: hidden;
   background: var(--light-bg);
 }
@@ -133,7 +134,7 @@
 .featured-article-content {
   display: flex;
   flex-direction: column;
-  padding: 22px 20px 19px;
+  padding: 16px 15px 15px;
 }
 
 .featured-article-meta {
@@ -157,10 +158,10 @@
 }
 
 .featured-article-title {
-  min-height: 52px;
-  margin-bottom: 10px;
+  min-height: 44px;
+  margin-bottom: 8px;
   font-family: var(--font-heading);
-  font-size: 19px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -176,11 +177,11 @@
 }
 
 .featured-article-excerpt {
-  min-height: 66px;
-  margin-bottom: 20px;
+  min-height: 58px;
+  margin-bottom: 12px;
   color: var(--text-color);
-  font-size: 13px;
-  line-height: 1.7;
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 .featured-article-footer {
@@ -188,7 +189,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding-top: 15px;
+  padding-top: 8px;
   border-top: 1px solid var(--border-color);
 }
 
@@ -200,8 +201,8 @@
 }
 
 .featured-author img {
-  width: 37px;
-  height: 37px;
+  width: 30px;
+  height: 30px;
   flex-shrink: 0;
   object-fit: cover;
   border-radius: 50%;
@@ -231,8 +232,8 @@
 }
 
 .featured-read-more {
-  width: 35px;
-  height: 35px;
+  width: 30px;
+  height: 30px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -251,7 +252,7 @@
 .featured-bottom-action {
   display: flex;
   justify-content: center;
-  margin-top: 40px;
+  margin-top: 30px;
 }
 
 .featured-all-button {
@@ -291,7 +292,7 @@
   }
 
   .featured-article-image-wrapper {
-    height: 230px;
+    height: 155px;
   }
 }
 
@@ -305,7 +306,7 @@
   }
 
   .featured-article-image-wrapper {
-    height: 210px;
+    height: 135px;
   }
 }
 

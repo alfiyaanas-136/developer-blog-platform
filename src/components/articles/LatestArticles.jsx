@@ -19,7 +19,7 @@ function LatestArticles() {
       (a, b) =>
         new Date(b.publishedAt) - new Date(a.publishedAt)
     )
-    .slice(0, 6);
+    .slice(0, 4);
 
   return (
     <section className="latest-articles-section">
@@ -63,7 +63,7 @@ function LatestArticles() {
               const bookmarked = isBookmarked(article.slug);
 
               return (
-                <Col key={article.id} lg={4} md={6}>
+                <Col key={article.id} lg={3} md={4} sm={6}>
                   <article className="latest-article-card">
                     <div className="latest-article-image-wrapper">
                       <Link to={`/articles/${article.slug}`}>

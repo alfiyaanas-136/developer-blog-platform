@@ -12,7 +12,7 @@ export const articles = [
       avatar: 'https://i.pravatar.cc/150?img=12',
     },
     category: 'React',
-    tags: ['React', 'JavaScript', 'Frontend'],
+    tags: ['React', 'Frontend'],
     coverImage:
       'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200',
     publishedAt: '2026-11-20',

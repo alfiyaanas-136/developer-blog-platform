@@ -45,8 +45,19 @@ function Articles() {
 
   const [currentPage, setCurrentPage] = useState(1);
   const [sortBy, setSortBy] = useState('newest');
-  const [searchTerm, setSearchTerm] = useState('');
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
+
+  const urlSearchTerm = searchParams.get('search') || '';
+
+  const [searchState, setSearchState] = useState({
+    urlSearchTerm,
+    value: urlSearchTerm,
+  });
+
+  const searchTerm =
+    searchState.urlSearchTerm === urlSearchTerm
+      ? searchState.value
+      : urlSearchTerm;
 
   const [selectedCategory, setSelectedCategory] = useState(
     () => searchParams.get('category') || 'All'
@@ -102,12 +113,25 @@ function Articles() {
   // Search handler
   function handleSearch(event) {
     setCurrentPage(1);
-    setSearchTerm(event.target.value);
+
+    setSearchState({
+      urlSearchTerm,
+      value: event.target.value,
+    });
   }
 
   function clearSearch() {
     setCurrentPage(1);
-    setSearchTerm('');
+
+    setSearchState({
+      urlSearchTerm: '',
+      value: '',
+    });
+
+    const nextParams = new URLSearchParams(searchParams);
+    nextParams.delete('search');
+
+    setSearchParams(nextParams, { replace: true });
   }
 
   // Category handler
@@ -131,7 +155,14 @@ function Articles() {
   // Clear all filters
   function clearFilters() {
     setCurrentPage(1);
-    setSearchTerm('');
+
+    setSearchState({
+      urlSearchTerm: '',
+      value: '',
+    });
+
+    setSearchParams({}, { replace: true });
+
     setSelectedCategory('All');
     setSelectedTag('All');
     setSortBy('newest');
